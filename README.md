@@ -1,5 +1,6 @@
 Steps to run these examples: 
 # First, ensure you've compiled the code
+
 Run the gcc command to compile the c file. 
 Ex1: gcc -O0 -o ex1 ex1.c
 Ex2: gcc -o0 -mavx2 -o ex2 ex2.c
